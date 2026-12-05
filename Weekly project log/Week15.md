@@ -1,0 +1,6 @@
+- Presented the final deer-deterrent prototype and shared our findings from the detection tests, user testing, and prototype survey before returning our project supplies.
+- Explained how the PIR, vibration module, camera, speaker, and LED work together to confirm a target before activating the deterrent.
+- Discussed the nighttime tests, including successful detection of an illuminated hand and cardboard target, and the limitation with completely black clothing.
+- 12/2/26 Rechecked the ESP32-S3 and confirmed a full detection and alarm sequence, while documenting the intermittent camera capture timeouts that still needed improvement.
+- Updated the repository with the last course implementation, test evidence, known issues, and parts and findings in the FinalReportCode folder.
+- Reflected on future improvements to camera reliability, wiring, nighttime illumination, and testing at measured distances.
